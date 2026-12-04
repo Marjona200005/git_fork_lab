@@ -1,0 +1,4 @@
+LOCAL REMOTE SYNCHRONIZATION TEST
+
+This file was created in the original repository.
+It will be synchronized using Git fetch, merge and push commands.
